@@ -86,7 +86,7 @@ while True:
                 with open(user_g[1] + '_' + str(user_g[0]) + '.txt', 'r') as f:
                     test = f.readlines()
                 if len(test) == 0 :
-                    print(' you not have  any requests now <3 ')
+                    print('You have no requests right now.')
 
                 else:
                     ids = []
@@ -110,7 +110,6 @@ while True:
                     for resp in ids_names:
                         if respon == resp[1]:
                             ids.remove(req[0])
-                            print(ids)
                             with open(resp[0]+'_'+resp[1]+'.txt','r') as f:
                                 test2 = f.readlines()
                                 if len(test2) == 0:
@@ -148,7 +147,6 @@ while True:
                                     with open(user_g[1]+ '_'+str(user_g[0])+'.txt','r') as f:
                                         date_ = json.load(f)
                                     for i in date_:
-                                        print(ids)
                                         if i[0] not in ids:
                                             date_.remove(i)
                                             with open(user_g[1]+ '_'+str(user_g[0])+'.txt','w') as f:
@@ -188,15 +186,14 @@ while True:
                                 if len(lines) == 0:
                                     with open(user[1] + '_' + str(user[0])+'.txt','w') as f:
                                         json.dump([[user_g[0],user_g[1],'want this job ']],f)
-                                        print(' your request has been sent successfully <3')
+                                        print('Your request has been sent successfully.')
                                 else:
-                                    print('in else')
                                     with open(user[1] + '_' + str(user[0])+'.txt','r') as f:
                                         date = json.load(f)
                                     date.append([user_g[0] , str(user_g[1]),'want this job '])
                                     with open(user[1] + '_' + str(user[0])+'.txt','w') as f :
                                         json.dump(date,f)
-                                    print(' your request has been sent successfully <3')
+                                    print('Your request has been sent successfully.')
 
                     elif request == 'thx' or 'thanks':
                         return
