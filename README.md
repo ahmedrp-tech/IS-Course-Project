@@ -8,7 +8,7 @@ The point of the assignment was file and directory handling with the standard li
 
 - **Accounts.** Sign up with name, email, password and a type, `client` or `freelancer`. Emails are checked for duplicates on sign up, and login matches email and password.
 - **Client flow.** Post a job (title and description), then list the requests that arrived for it and accept or refuse each one.
-- **Freelancer flow.** List the open jobs, pick one by its id to send a request, or search by title, or leave.
+- **Freelancer flow.** List the open jobs, then pick one by its id to send a request, or leave.
 - **Storage.** `users_main.txt` holds the account table as JSON. `jobs.txt` holds posted jobs. Each user also gets a `<name>_<id>.txt` file that acts as their inbox of requests and decisions.
 - **Bootstrap.** On first run the program creates the data files it needs instead of failing on a missing file.
 
