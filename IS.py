@@ -195,7 +195,7 @@ while True:
                                         json.dump(date,f)
                                     print('Your request has been sent successfully.')
 
-                    elif request == 'thx' or 'thanks':
+                    elif request in ('thx', 'thanks'):
                         return
                     else:
                         print('this id isn`t not exist ')
